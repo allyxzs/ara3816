@@ -1,0 +1,10 @@
+name: ara3816
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Description Planner — planner of audio description adaptations with steps, estimated costs and priorities (ARA 3816, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3816:
+    main: src/main.cr
