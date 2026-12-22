@@ -1,0 +1,33 @@
+{
+ "n": 3816,
+ "name": "Description Planner",
+ "function": "planner of audio description adaptations with steps, estimated costs and priorities",
+ "palette": "#fb923c",
+ "layout": "rail",
+ "port": 38160,
+ "defaults": [
+  26.0,
+  7.0,
+  125.0,
+  8.0
+ ],
+ "result": [
+  3250.0,
+  3.71,
+  30.77,
+  49.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 60 m0 -6 a6 6 0 0 1 6 6 a12 12 0 0 1 -12 12 a24 24 0 0 1 -24 -24 a42 42 0 0 1 42 -42\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"7\"/></svg>"
+}
